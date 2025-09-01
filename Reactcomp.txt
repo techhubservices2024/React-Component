@@ -1,0 +1,16 @@
+// Hero.jsx
+import React from 'react';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import './Hero.css';
+
+const Hero = () => (
+  <section className="hero d-flex align-items-center justify-content-center text-center">
+    <div className="container">
+      <h1 className="display-4">Welcome to Our Client&apos;s Site</h1>
+      <p className="lead">Full‑stack solutions powered by React, Node, and Angular.</p>
+      <a href="#contact" className="btn btn-primary btn-lg mt-3">Get in Touch</a>
+    </div>
+  </section>
+);
+
+export default Hero;
